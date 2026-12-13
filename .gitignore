@@ -1,0 +1,11 @@
+# Compiled binaries
+solution
+checker
+brute
+a.out
+*.o
+*.exe
+
+# OS / editor
+.DS_Store
+.vscode/
